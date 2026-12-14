@@ -6,31 +6,41 @@
 </head>
 <body>
 
-<h1>🍔 QuickBite Fast Food</h1>
+<h1>🍔 QuickBite Fast Food Ordering System</h1>
 
 <div class="menu">
 
     <div class="card">
         <h3>Burger</h3>
-        <p>₱120</p>
-        <input type="number" min="0" value="0">
+        <p>Price: ₱120</p>
+        <p>Available: 50</p>
+        <input type="number" id="burger" min="0" value="0">
     </div>
 
     <div class="card">
         <h3>Fries</h3>
-        <p>₱60</p>
-        <input type="number" min="0" value="0">
+        <p>Price: ₱60</p>
+        <p>Available: 100</p>
+        <input type="number" id="fries" min="0" value="0">
     </div>
 
     <div class="card">
         <h3>Chicken Meal</h3>
-        <p>₱150</p>
-        <input type="number" min="0" value="0">
+        <p>Price: ₱150</p>
+        <p>Available: 50</p>
+        <input type="number" id="chicken" min="0" value="0">
     </div>
 
 </div>
 
-<button onclick="placeOrder()">Place Order</button>
+<button onclick="placeOrder()">
+    Place Order
+</button>
+
+<div id="summary">
+    <h2>Order Summary</h2>
+    <p>Select items and click Place Order</p>
+</div>
 
 <script src="app.js"></script>
 

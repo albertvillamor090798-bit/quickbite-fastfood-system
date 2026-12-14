@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-QuickBite is an online fast-food ordering application that allows customers to select menu items, enter quantities, and calculate order totals.
+QuickBite is an online fast-food ordering application that allows customers to select menu items, enter quantities, and view an order summary.
 
 ## Technologies Used
 
@@ -15,11 +15,40 @@ QuickBite is an online fast-food ordering application that allows customers to s
 ## Features
 
 - Display menu items
-- Display prices
-- Enter quantities
-- Order summary
-- API integration
-- COBOL business logic
+- Display prices and available quantities
+- Customer quantity selection
+- Order summary generation
+- Total amount calculation
+- API integration through Node.js
+- COBOL backend business logic
+
+## Menu Items
+
+| Item | Price |
+|--------|--------|
+| Burger | ₱120 |
+| Fries | ₱60 |
+| Chicken Meal | ₱150 |
+
+## System Flow
+
+Frontend (HTML/CSS/JavaScript)
+
+↓
+
+Node.js API
+
+↓
+
+COBOL Backend
+
+↓
+
+Calculate Order Total
+
+↓
+
+Return Results to User
 
 ## Sample Order Process
 

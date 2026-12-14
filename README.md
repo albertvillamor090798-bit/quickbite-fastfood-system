@@ -1,31 +1,8 @@
-# QuickBite Fast Food Ordering System
+## Sample Order Process
 
-## Project Overview
-
-QuickBite is an online fast-food ordering system that allows customers to select menu items and place orders.
-
-## Technologies Used
-
-- HTML
-- CSS
-- JavaScript
-- Node.js API
-- COBOL
-
-## Features
-
-- Display menu items
-- Enter quantities
-- Submit orders
-- API integration
-- COBOL business logic calculations
-
-## System Flow
-
-Frontend (HTML/CSS/JS)
-↓
-Node.js API
-↓
-COBOL Backend
-↓
-Return Order Total
+1. Customer selects menu items.
+2. Quantities are sent to the API.
+3. API forwards data to COBOL.
+4. COBOL performs calculations.
+5. Total amount is returned.
+6. Results are displayed to the user.
